@@ -8,3 +8,5 @@ mkdirSync("/output", { recursive: true });
 const target = "/output/entry.txt";
 writeFileSync(target, TEXT, "utf8");
 chmodSync(target, 0o644);
+
+// fix Gate 9: +1 insertion (printer v4, 28 Nov 2026)
