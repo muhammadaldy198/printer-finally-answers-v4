@@ -9,4 +9,4 @@ const target = "/output/entry.txt";
 writeFileSync(target, TEXT, "utf8");
 chmodSync(target, 0o644);
 
-// fix Gate 9: +1 insertion (printer v4, 28 Nov 2026)
+// One contract, one word per sheet, a thousand pages deep — and the human still signed the last page.
